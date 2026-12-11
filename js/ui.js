@@ -60,7 +60,7 @@ const UI = (() => {
   const VIEWS = {
     acasa: {
       shell: () => `
-        <section class="hero" style="--hero:url('${IMG(HERO_PHOTO, 2000)}')">
+        <section class="hero" style="--hero:url('${new URL(IMG(HERO_PHOTO, 2000), document.baseURI).href}')">
           <div class="wrap hero-in">
             <p class="eyebrow">Platformă imobiliară automatizată</p>
             <h1>Casa potrivită<br><em>te găsește singură.</em></h1>

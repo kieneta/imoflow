@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ImoFlow · imobiliare automatizate</title>
+  <meta name="claude:search" content="ImoFlow este o platformă imobiliară demonstrativă pentru Chișinău, cu temă întunecată bleumarin și auriu, care lucrează singură: simulează o piață live, estimează prețul corect cu un model de regresie și semnalează ofertele avantajoase. Utilizatorul își creează reguli DACĂ → ATUNCI, salvează favorite și primește vizionări programate automat, iar proprietarii publică anunțuri cu preț recomandat de AI.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="logo" href="#acasa">IMO<span>FLOW</span></a>
+      <nav>
+        <a href="#acasa" data-nav="acasa">Acasă</a>
+        <a href="#explorare" data-nav="explorare">Explorează</a>
+        <a href="#piata" data-nav="piata">Piața live</a>
+        <a href="#automatizari" data-nav="automatizari">Automatizări</a>
+        <a href="#proprietar" data-nav="proprietar">Proprietar</a>
+      </nav>
+      <div class="top-r">
+        <button id="live" class="live" data-action="live" title="Pornește / oprește simularea pieței"><i></i><span id="live-label">LIVE</span><small id="clock"></small></button>
+        <a class="icon-btn" href="#favorite" data-nav="favorite" title="Favorite">♥<b id="fav-count"></b></a>
+        <button class="icon-btn" data-action="drawer" title="Alerte">🔔<b id="badge" class="badge" hidden></b></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="view"></main>
+
+  <footer class="wrap foot">
+    <span><b class="logo sm">IMO<span>FLOW</span></b> · proiect individual, Ingineria Programării</span>
+    <button class="link small" data-action="reset-demo">Resetează demonstrația</button>
+  </footer>
+
+  <aside id="drawer" class="drawer" hidden>
+    <div class="drawer-h"><h3>Alerte</h3><button class="link small" data-action="clear-notifs">Șterge tot</button></div>
+    <ul id="drawer-list"></ul>
+  </aside>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Detalii anunț">
+      <button class="close" data-action="close-modal" aria-label="Închide">×</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+  <div id="toasts" aria-live="polite"></div>
+
+  <script src="js/core.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/pricing.js"></script>
+  <script src="js/recommend.js"></script>
+  <script src="js/rules.js"></script>
+  <script src="js/viewings.js"></script>
+  <script src="js/market.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+# Pe GitHub se publică doar site-ul; documentația rămâne locală
+*
+!.gitignore
+!.nojekyll
+!index.html
+!css/
+!css/**
+!js/
+!js/**
+!img/
+!img/**
